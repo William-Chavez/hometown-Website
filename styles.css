@@ -1,0 +1,59 @@
+.header{
+    background-image: url("images/Standpipe.jpeg");
+    text-align: center;
+    background-size:cover;
+    height: 400px;
+    padding-top: 25px;
+    color: #000066;
+}
+.places{
+    display: flex;
+    flex-direction:row;
+    justify-content: space-around;
+}
+.card{
+    height: 450px;
+    width: 300px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+}
+.pic{
+    border-radius: 50%;
+    background-size: cover;
+    
+    width: 200px;
+    height: 200px;
+}
+#forest{
+    background-image: url("images/ANForest.jpeg");
+}
+#zoo{
+    background-image: url("images/zoo.jpeg");
+}
+#ac{
+    background-image: url("images/ac.jpeg");
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 25px;
+    background-color: aquamarine;
+}
+.guide{
+    width: 500px;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+#profile{
+    height: 200px;
+}
+#my-intro{
+    padding-left: 10px;
+}
